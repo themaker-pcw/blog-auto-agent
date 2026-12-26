@@ -1,0 +1,8 @@
+{
+  "name": "blog-auto-agent",
+  "description": "블로그 글을 쓰고 · 그리고 · 네이버에 임시저장까지 해 두는 에이전트. 같이 쓰기(글쓰기 5단계)와 맡기기(알아서 써 줘) 두 길. 발행은 사람이 누른다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Another_Self"
+  }
+}
