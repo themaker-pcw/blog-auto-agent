@@ -986,7 +986,7 @@ def main():
     f = sub.add_parser("find")
     f.add_argument("query")
     f.add_argument("--top", type=int, default=8)
-    f.add_argument("--src", default="")
+    f.add_argument("--src", default="재료,조사,지난글,블로그,작업")
     f.add_argument("--worklog", default="")
     f.add_argument("--out", default="")
     s = sub.add_parser("similar")
